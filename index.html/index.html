@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz de Futebol</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>Quiz de Futebol ⚽</h1>
+        <div class="quiz-header">
+            <div class="quiz-info">
+                <span class="question-counter">Pergunta 1/15</span>
+                <span class="score">Pontuação: 0</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
+        
+        <div class="question-container">
+            <h2 class="question" id="question">Carregando pergunta...</h2>
+            <div class="options">
+                <button class="option" data-option="A">A) <span class="option-text"></span></button>
+                <button class="option" data-option="B">B) <span class="option-text"></span></button>
+                <button class="option" data-option="C">C) <span class="option-text"></span></button>
+                <button class="option" data-option="D">D) <span class="option-text"></span></button>
+                <button class="option" data-option="E">E) <span class="option-text"></span></button>
+            </div>
+        </div>
+        
+        <div class="navigation">
+            <button class="btn" id="previous" disabled>Anterior</button>
+            <button class="btn" id="next">Próxima</button>
+            <button class="btn" id="finish" style="display: none;">Finalizar</button>
+        </div>
+    </div>
+    
+    <div class="result-container" style="display: none;">
+        <h2>Resultado do Quiz</h2>
+        <p class="final-score">Sua pontuação: <span id="score-value">0</span></p>
+        <p class="result-message" id="result-message"></p>
+        <button class="btn" id="restart">Fazer novamente</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
